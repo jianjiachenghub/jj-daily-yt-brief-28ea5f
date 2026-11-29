@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 09:19:32 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:32:45 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -27,6 +27,20 @@
       <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-11-29.mp3" length="6295916" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-x-2026-11-29</guid>
       <itunes:duration>00:13:07</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>2026-11-29 每日简报</title>
+      <itunes:title>2026-11-29 每日简报</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>OpenAI周五反诉苹果，指控窃取商业秘密并施压共用供应商，两家公司在消费级人工智能硬件上打成对攻。周五美股和亚洲收盘昨天已经核对，今天补上科创50涨15.07%，以及言究院、MacroMicro对急弹和2027年升息路径的分析框架。SpaceX与马斯克承诺向有效「川普账户」赠股；下周将迎来黄仁勋国会问询，明天起融资保证金比例调回80%。</description>
+      <itunes:summary>OpenAI周五反诉苹果，指控窃取商业秘密并施压共用供应商，两家公司在消费级人工智能硬件上打成对攻。周五美股和亚洲收盘昨天已经核对，今天补上科创50涨15.07%，以及言究院、MacroMicro对急弹和2027年升息路径的分析框架。SpaceX与马斯克承诺向有效「川普账户」赠股；下周将迎来黄仁勋国会问询，明天起融资保证金比例调回80%。</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-11-29.mp3" length="5569388" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-2026-11-29</guid>
+      <itunes:duration>00:11:36</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
