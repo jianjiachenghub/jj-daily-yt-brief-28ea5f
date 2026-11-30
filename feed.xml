@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 08:29:42 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:30:48 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -24,9 +24,9 @@
       <description>今日精选从谷歌账号被连带冻结的讨论说起：第三方工具接入 Gemini 订阅，可能把邮件、云盘和支付一起停掉，但也有当事人撤回了「就是 Antigravity 导致封号」的说法。市场结构上，美国家庭金融资产里股票占比超过 40%，价值股今年迄今大幅领先成长股；YouTube 在美国电视收看时长里已超过几家传统流媒体之和。模型层则把「会组合知识」和「会拓展前提」分开，工程实践则继续强调可自托管、可检查和可撤回。</description>
       <itunes:summary>今日精选从谷歌账号被连带冻结的讨论说起：第三方工具接入 Gemini 订阅，可能把邮件、云盘和支付一起停掉，但也有当事人撤回了「就是 Antigravity 导致封号」的说法。市场结构上，美国家庭金融资产里股票占比超过 40%，价值股今年迄今大幅领先成长股；YouTube 在美国电视收看时长里已超过几家传统流媒体之和。模型层则把「会组合知识」和「会拓展前提」分开，工程实践则继续强调可自托管、可检查和可撤回。</itunes:summary>
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-11-30.mp3" length="5252780" type="audio/mpeg"/>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-11-30.mp3" length="5266028" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-x-2026-11-30</guid>
-      <itunes:duration>00:10:57</itunes:duration>
+      <itunes:duration>00:10:58</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
