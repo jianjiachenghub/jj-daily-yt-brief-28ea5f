@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 09:28:22 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:26:16 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-02 X 精选</title>
+      <itunes:title>2026-12-02 X 精选</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>12月1日，伯克希尔宣布沃伦·巴菲特逝世，享年96岁；接班安排已在过去一年里完成。同一天，亚马逊发布开放权重编程模型 Ergo，谷歌 DeepMind 开源用于预测细胞药物反应的 CellGemma，Anthropic 推出 Apple Watch 版 Claude，AWS 则计划把 Claude 放进客户自己的数据中心。市场方面，VIX 六个交易日大幅回落，亚特兰大联储将四季度增速即时估计上调到 3.1%，英伟达财务官称云协议仍有超过 2.5 万亿美元待执行。</description>
+      <itunes:summary>12月1日，伯克希尔宣布沃伦·巴菲特逝世，享年96岁；接班安排已在过去一年里完成。同一天，亚马逊发布开放权重编程模型 Ergo，谷歌 DeepMind 开源用于预测细胞药物反应的 CellGemma，Anthropic 推出 Apple Watch 版 Claude，AWS 则计划把 Claude 放进客户自己的数据中心。市场方面，VIX 六个交易日大幅回落，亚特兰大联储将四季度增速即时估计上调到 3.1%，英伟达财务官称云协议仍有超过 2.5 万亿美元待执行。</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-02.mp3" length="5568236" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-x-2026-12-02</guid>
+      <itunes:duration>00:11:36</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-01 X 精选</title>
       <itunes:title>2026-12-01 X 精选</itunes:title>
@@ -1683,20 +1697,6 @@
       <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-10-17.mp3" length="4386860" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-x-2026-10-17</guid>
       <itunes:duration>00:09:08</itunes:duration>
-      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>2026-10-16 每日简报</title>
-      <itunes:title>2026-10-16 每日简报</itunes:title>
-      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
-      <description>2026-10-16（周五）每日简报：昨夜美股被 9 月 CPI、PPI 超预期和 AI 融资焦虑（CoreWeave）夹击，半导体重挫、韩国股市熔断，随后台积电财报带动反弹；另聊黄奇帆被查、华为尊界刹车争议等中文财经与政经频道的热门话题。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
-      <itunes:summary>2026-10-16（周五）每日简报：昨夜美股被 9 月 CPI、PPI 超预期和 AI 融资焦虑（CoreWeave）夹击，半导体重挫、韩国股市熔断，随后台积电财报带动反弹；另聊黄奇帆被查、华为尊界刹车争议等中文财经与政经频道的热门话题。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
-      <pubDate>Fri, 16 Oct 2026 08:30:00 +0800</pubDate>
-      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-10-16.mp3" length="5342828" type="audio/mpeg"/>
-      <guid isPermaLink="false">jj-daily-brief-2026-10-16</guid>
-      <itunes:duration>00:11:08</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
