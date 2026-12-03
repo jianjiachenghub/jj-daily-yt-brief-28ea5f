@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 09:25:32 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:32:59 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -27,6 +27,20 @@
       <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-03.mp3" length="5103980" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-x-2026-12-03</guid>
       <itunes:duration>00:10:38</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>2026-12-03 每日简报</title>
+      <itunes:title>2026-12-03 每日简报</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>伯克希尔B类股在巴菲特辞世后的首个完整交易日收涨0.39%，报575.96美元；美股则是道指连涨第七日、纳指回落，英伟达跌3%。议员转述黄仁勋在闭门问询中不再否认芯片分流，总法务顾问蒂特的证词被指与他冲突；今晚23点是参议院公开听证。另有Salesforce展望不及预期盘后大跌，以及亚马逊云科技新模型和特斯拉董事长连任表决。</description>
+      <itunes:summary>伯克希尔B类股在巴菲特辞世后的首个完整交易日收涨0.39%，报575.96美元；美股则是道指连涨第七日、纳指回落，英伟达跌3%。议员转述黄仁勋在闭门问询中不再否认芯片分流，总法务顾问蒂特的证词被指与他冲突；今晚23点是参议院公开听证。另有Salesforce展望不及预期盘后大跌，以及亚马逊云科技新模型和特斯拉董事长连任表决。</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-12-03.mp3" length="5408108" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-2026-12-03</guid>
+      <itunes:duration>00:11:16</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -1683,20 +1697,6 @@
       <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-10-20.mp3" length="4730732" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-2026-10-20</guid>
       <itunes:duration>00:09:51</itunes:duration>
-      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>2026-10-19 X 精选</title>
-      <itunes:title>2026-10-19 X 精选</itunes:title>
-      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
-      <description>今日精选覆盖 Anthropic 公共收益基金、Mollick 对 token 结构与产品基建的观察、花叔开源 Huashu-motion 与 Claude Code 缓存技巧、OpenCode 自建 DeepSeek 推理及持续攻防，以及 SemiAnalysis 对 GLM 5.3 后训练的拆解。投资侧聚焦「黑色星期一」噪音与智能手机、购房、家庭债务等冷数据，并讨论 neocloud 融资错配；商业与工程侧包括付费墙对 AI 不可见、earn-out 陷阱、token KPI 与远程部署翻车。</description>
-      <itunes:summary>今日精选覆盖 Anthropic 公共收益基金、Mollick 对 token 结构与产品基建的观察、花叔开源 Huashu-motion 与 Claude Code 缓存技巧、OpenCode 自建 DeepSeek 推理及持续攻防，以及 SemiAnalysis 对 GLM 5.3 后训练的拆解。投资侧聚焦「黑色星期一」噪音与智能手机、购房、家庭债务等冷数据，并讨论 neocloud 融资错配；商业与工程侧包括付费墙对 AI 不可见、earn-out 陷阱、token KPI 与远程部署翻车。</itunes:summary>
-      <pubDate>Mon, 19 Oct 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-10-19.mp3" length="5741036" type="audio/mpeg"/>
-      <guid isPermaLink="false">jj-daily-brief-x-2026-10-19</guid>
-      <itunes:duration>00:11:58</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>

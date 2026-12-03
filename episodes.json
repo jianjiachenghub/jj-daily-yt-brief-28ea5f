@@ -10,6 +10,16 @@
   "pubDate": "Thu, 03 Dec 2026 09:00:00 +0800"
  },
  {
+  "slug": "youtube",
+  "date": "2026-12-03",
+  "title": "2026-12-03 每日简报",
+  "description": "伯克希尔B类股在巴菲特辞世后的首个完整交易日收涨0.39%，报575.96美元；美股则是道指连涨第七日、纳指回落，英伟达跌3%。议员转述黄仁勋在闭门问询中不再否认芯片分流，总法务顾问蒂特的证词被指与他冲突；今晚23点是参议院公开听证。另有Salesforce展望不及预期盘后大跌，以及亚马逊云科技新模型和特斯拉董事长连任表决。",
+  "file": "brief-2026-12-03.mp3",
+  "length": 5408108,
+  "duration": "00:11:16",
+  "pubDate": "Thu, 03 Dec 2026 08:30:00 +0800"
+ },
+ {
   "slug": "x",
   "date": "2026-12-02",
   "title": "2026-12-02 X 精选",
@@ -1188,15 +1198,5 @@
   "length": 4730732,
   "duration": "00:09:51",
   "pubDate": "Tue, 20 Oct 2026 08:30:00 +0800"
- },
- {
-  "slug": "x",
-  "date": "2026-10-19",
-  "title": "2026-10-19 X 精选",
-  "description": "今日精选覆盖 Anthropic 公共收益基金、Mollick 对 token 结构与产品基建的观察、花叔开源 Huashu-motion 与 Claude Code 缓存技巧、OpenCode 自建 DeepSeek 推理及持续攻防，以及 SemiAnalysis 对 GLM 5.3 后训练的拆解。投资侧聚焦「黑色星期一」噪音与智能手机、购房、家庭债务等冷数据，并讨论 neocloud 融资错配；商业与工程侧包括付费墙对 AI 不可见、earn-out 陷阱、token KPI 与远程部署翻车。",
-  "file": "brief-x-2026-10-19.mp3",
-  "length": 5741036,
-  "duration": "00:11:58",
-  "pubDate": "Mon, 19 Oct 2026 09:00:00 +0800"
  }
 ]
