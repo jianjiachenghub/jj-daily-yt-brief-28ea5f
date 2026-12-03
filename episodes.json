@@ -1,6 +1,16 @@
 [
  {
   "slug": "x",
+  "date": "2026-12-03",
+  "title": "2026-12-03 X 精选",
+  "description": "纳斯达克与纽交所 Arca 将于 12 月 6 日起把美股交易扩至每天 23 小时；数据中心营建支出按年率超过 1000 亿美元，美联储隔夜回购的“巨额注资”被指出不能累加。杰夫·迪恩的 Discovery Loop 完成 12 亿美元种子轮，OpenAI 与 SpaceX 就 Grok Build（原 Cursor）达成新协议，并宣布模型可在企业机房运行。另有 Anthropic 的幸福感观察研究、桑德斯的“国家紧急状态”演讲，以及宝玉关于先审设计、再跑验收的工程实践。",
+  "file": "brief-x-2026-12-03.mp3",
+  "length": 5103980,
+  "duration": "00:10:38",
+  "pubDate": "Thu, 03 Dec 2026 09:00:00 +0800"
+ },
+ {
+  "slug": "x",
   "date": "2026-12-02",
   "title": "2026-12-02 X 精选",
   "description": "12月1日，伯克希尔宣布沃伦·巴菲特逝世，享年96岁；接班安排已在过去一年里完成。同一天，亚马逊发布开放权重编程模型 Ergo，谷歌 DeepMind 开源用于预测细胞药物反应的 CellGemma，Anthropic 推出 Apple Watch 版 Claude，AWS 则计划把 Claude 放进客户自己的数据中心。市场方面，VIX 六个交易日大幅回落，亚特兰大联储将四季度增速即时估计上调到 3.1%，英伟达财务官称云协议仍有超过 2.5 万亿美元待执行。",
@@ -1188,15 +1198,5 @@
   "length": 5705708,
   "duration": "00:11:53",
   "pubDate": "Mon, 19 Oct 2026 08:30:00 +0800"
- },
- {
-  "slug": "x",
-  "date": "2026-10-18",
-  "title": "2026-10-18 X 精选",
-  "description": "DeepSeek 周末发布 V4.1-Flash-1017，花叔实测约 5 亿 token、28 元；OpenCode Console 遭蒸馏攻击，约 1.4% 绑定外部密钥的用户受影响。宏观侧美国公债利息支出创纪录 1.36 万亿美元，四大科技 AI 资本开支或达 7500 亿美元。另有 Chollet、Mollick、Addy Osmani 等对 agent 自动化与验证瓶颈的讨论。",
-  "file": "brief-x-2026-10-18.mp3",
-  "length": 4177964,
-  "duration": "00:08:42",
-  "pubDate": "Sun, 18 Oct 2026 09:50:00 +0800"
  }
 ]
