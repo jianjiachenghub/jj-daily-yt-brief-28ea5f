@@ -20,6 +20,16 @@
   "pubDate": "Thu, 03 Dec 2026 09:00:00 +0800"
  },
  {
+  "slug": "rss",
+  "date": "2026-12-03",
+  "title": "2026-12-03 RSS 新闻日报",
+  "description": "2026-12-03 RSS 新闻日报（单人口播）：12月3日｜扩张遇上约束 今日判断：模型竞价加速，融资与安全约束加重。 ①亚马逊推出开放权重长任务模型，输出每百万词元3美元。 ②英伟达兜底的31亿美元芯片贷款仍受阻。 ③DeepSeek或因安全问题限制开源。 接下来要盯什么：融资进展与开源限制的具体范围。  内容为 AI 整理，仅供信息参考，不构成投资建议。",
+  "file": "brief-rss-2026-12-03.mp3",
+  "length": 8976620,
+  "duration": "00:18:42",
+  "pubDate": "Thu, 03 Dec 2026 09:00:00 +0800"
+ },
+ {
   "slug": "youtube",
   "date": "2026-12-03",
   "title": "2026-12-03 每日简报",
@@ -1188,15 +1198,5 @@
   "length": 4952876,
   "duration": "00:10:19",
   "pubDate": "Wed, 21 Oct 2026 08:30:00 +0800"
- },
- {
-  "slug": "x",
-  "date": "2026-10-20",
-  "title": "2026-10-20 X 精选",
-  "description": "今日精选聚焦 Anthropic 上市前的连锁消息：传闻中更会揣摩意图的新模型、OpenAI 抢在其 IPO 前融资约 300 亿美元，以及网易 LobsterAI 办公 Agent 报告里缓存价格造成的七倍成本差。还有 OpenAI 老语言迁移能力、Meta 开源可本地运行的 Muse Glimmer、腾讯开源 Octop 与 Vercel 开源 libfx 产物生成器。投资侧关注美股保证金债务占 GDP 创纪录；商业与工程侧包括 AI 催收员、Agent 定价逻辑、Omarchy 的 Agent 自动 QA 与 Bun 的 AOT 尝试。",
-  "file": "brief-x-2026-10-20.mp3",
-  "length": 5287532,
-  "duration": "00:11:01",
-  "pubDate": "Tue, 20 Oct 2026 09:00:00 +0800"
  }
 ]
