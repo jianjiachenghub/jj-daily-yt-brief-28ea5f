@@ -1,6 +1,16 @@
 [
  {
   "slug": "x",
+  "date": "2026-12-05",
+  "title": "2026-12-05 X 精选",
+  "description": "今日精选：通义千问开源可在单卡运行的 Qwen 4 模型；Anthropic 公开预训练损失曲线，讨论如何给前沿模型限速；台积电在亚利桑那为第五座晶圆厂奠基。美国十一月非农就业减少六千人，一条关于 OpenAI 的未证实传闻也扰动了市场。内容为信息整理，不构成投资建议。",
+  "file": "brief-x-2026-12-05.mp3",
+  "length": 5425580,
+  "duration": "00:11:18",
+  "pubDate": "Sat, 05 Dec 2026 09:00:00 +0800"
+ },
+ {
+  "slug": "x",
   "date": "2026-12-04",
   "title": "2026-12-04 X 精选",
   "description": "今日 X 精选：MiniMax 发布旗舰模型 M4，强调在算力约束下降低高带宽内存依赖；谷歌 DeepMind 推出可离线运行的开源医疗模型 MedGemma 2；OpenAI 说明如何衡量模型对齐，其基金会投入 1 亿美元帮助非营利组织落地人工智能。另有八家科技公司联合呼吁加快迁移抗量子密码，Salesforce 与 Snowflake 同日财报走势分化，以及基准测试审计、ESLint 与 HTML-in-Canvas 等工程实践。以上为信息整理，不构成投资建议。",
@@ -1188,15 +1198,5 @@
   "length": 5098988,
   "duration": "00:10:37",
   "pubDate": "Thu, 22 Oct 2026 08:30:00 +0800"
- },
- {
-  "slug": "x",
-  "date": "2026-10-21",
-  "title": "2026-10-21 X 精选",
-  "description": "DeepSeek 开源生产级推理框架 DeepInfer，知乎披露单集群日处理 155 万亿 token；英伟达开源机器人数据模型 Flora，OpenAI 收购 Orchestra Bio、Madry 回归负责安全。SpaceX 首次盈利并与特斯拉讨论合并，奈飞大跌，Salesforce 收购 Braze。另有 Vanta 吃下 token 成本的定价思路，以及 Agent 验证、持久化等工程实践。",
-  "file": "brief-x-2026-10-21.mp3",
-  "length": 4342508,
-  "duration": "00:09:03",
-  "pubDate": "Wed, 21 Oct 2026 09:00:00 +0800"
  }
 ]
