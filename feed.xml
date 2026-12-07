@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 09:58:47 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:29:46 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-07 X 精选</title>
+      <itunes:title>2026-12-07 X 精选</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>微软CEO纳德拉谈“建造智能”与“用智能创造价值”两条前沿；莫利克提醒不要把今天的便宜方案外推到未来，贝克则认为训练开支仍会被实验推高。投资上，市场定价本周美联储大概率加息，与总统要求降息的方向相反；秦巴弗兰克梳理了贝莱德2027年展望，以及12月11日到期的美国临时拨款。工程侧，邵萌整理了用工单管理智能体的四种用法，还有 Neon 代码审查、本地量化和国产算力适配等实测与整理。以上为信息整理，不构成投资建议。</description>
+      <itunes:summary>微软CEO纳德拉谈“建造智能”与“用智能创造价值”两条前沿；莫利克提醒不要把今天的便宜方案外推到未来，贝克则认为训练开支仍会被实验推高。投资上，市场定价本周美联储大概率加息，与总统要求降息的方向相反；秦巴弗兰克梳理了贝莱德2027年展望，以及12月11日到期的美国临时拨款。工程侧，邵萌整理了用工单管理智能体的四种用法，还有 Neon 代码审查、本地量化和国产算力适配等实测与整理。以上为信息整理，不构成投资建议。</itunes:summary>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-07.mp3" length="6577964" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-x-2026-12-07</guid>
+      <itunes:duration>00:13:42</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-06 X 精选</title>
       <itunes:title>2026-12-06 X 精选</itunes:title>
@@ -1683,20 +1697,6 @@
       <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-10-24.mp3" length="4363052" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-2026-10-24</guid>
       <itunes:duration>00:09:05</itunes:duration>
-      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>2026-10-23 X 精选</title>
-      <itunes:title>2026-10-23 X 精选</itunes:title>
-      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
-      <description>Claude 下周起默认开启自动模式，Anthropic 把 Agent Skills 捐给 Agentic AI 基金会，Claude Code 作者 Boris Cherny 分享五条实战原则。SpaceX 谋求 8 万个基站站点、筹划成为美国第四大运营商；纳指单日跌 2.9%，半导体杠杆 ETF 暴跌。以上为信息整理，不构成投资建议。</description>
-      <itunes:summary>Claude 下周起默认开启自动模式，Anthropic 把 Agent Skills 捐给 Agentic AI 基金会，Claude Code 作者 Boris Cherny 分享五条实战原则。SpaceX 谋求 8 万个基站站点、筹划成为美国第四大运营商；纳指单日跌 2.9%，半导体杠杆 ETF 暴跌。以上为信息整理，不构成投资建议。</itunes:summary>
-      <pubDate>Fri, 23 Oct 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-10-23.mp3" length="5454572" type="audio/mpeg"/>
-      <guid isPermaLink="false">jj-daily-brief-x-2026-10-23</guid>
-      <itunes:duration>00:11:22</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
