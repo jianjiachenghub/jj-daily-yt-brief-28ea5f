@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 09:47:26 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:25:45 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-10 X 精选</title>
+      <itunes:title>2026-12-10 X 精选</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>美联储 12 比 0 加息 25 个基点至 4.00%–4.25%，点阵图显示 2027 年多数官员预计再加两到三次；英伟达赶在截止前提交推迟的 10-Q，财务数字没有重述，附注披露台湾出口罚款可能重大和一年前的大陪审团传票。AI 方面，小米罗福莉发布循环语言模型研究 MiMiMo，OpenAI 公布单次请求的用电用水估算，谷歌把 Gemini 智能体放进办公套件并让 Ultra 订阅进入第三方编程工具。软件工程方面，Anthropic 介绍改动量增加 7 倍多、回滚率下降约三分之二的代码审查做法，Datadog 用内部评测检验给智能体的说明文件，另有 Claude 异步工具和 Argent 界面操作工具。</description>
+      <itunes:summary>美联储 12 比 0 加息 25 个基点至 4.00%–4.25%，点阵图显示 2027 年多数官员预计再加两到三次；英伟达赶在截止前提交推迟的 10-Q，财务数字没有重述，附注披露台湾出口罚款可能重大和一年前的大陪审团传票。AI 方面，小米罗福莉发布循环语言模型研究 MiMiMo，OpenAI 公布单次请求的用电用水估算，谷歌把 Gemini 智能体放进办公套件并让 Ultra 订阅进入第三方编程工具。软件工程方面，Anthropic 介绍改动量增加 7 倍多、回滚率下降约三分之二的代码审查做法，Datadog 用内部评测检验给智能体的说明文件，另有 Claude 异步工具和 Argent 界面操作工具。</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-10.mp3" length="6632492" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-x-2026-12-10</guid>
+      <itunes:duration>00:13:49</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-09 X 精选</title>
       <itunes:title>2026-12-09 X 精选</itunes:title>
@@ -1683,20 +1697,6 @@
       <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-10-27.mp3" length="5044076" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-2026-10-27</guid>
       <itunes:duration>00:10:30</itunes:duration>
-      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>2026-10-26 X 精选</title>
-      <itunes:title>2026-10-26 X 精选</itunes:title>
-      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
-      <description>马斯克称债务市场已对 neocloud 关门，200 多家 GPU 租赁商将大批倒下；OpenAI 用三成折扣从 Anthropic 手里抢走 Replit 和 Rippling 的编程开支。另有 X 上近九成开发者已让 AI 写大部分代码、宫本茂谈 AI 与创作、levelsio 的服务器安全审计、苹果首款触屏 Mac，以及美股期货、韩股和美国楼市动态。</description>
-      <itunes:summary>马斯克称债务市场已对 neocloud 关门，200 多家 GPU 租赁商将大批倒下；OpenAI 用三成折扣从 Anthropic 手里抢走 Replit 和 Rippling 的编程开支。另有 X 上近九成开发者已让 AI 写大部分代码、宫本茂谈 AI 与创作、levelsio 的服务器安全审计、苹果首款触屏 Mac，以及美股期货、韩股和美国楼市动态。</itunes:summary>
-      <pubDate>Mon, 26 Oct 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-10-26.mp3" length="5215148" type="audio/mpeg"/>
-      <guid isPermaLink="false">jj-daily-brief-x-2026-10-26</guid>
-      <itunes:duration>00:10:52</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
