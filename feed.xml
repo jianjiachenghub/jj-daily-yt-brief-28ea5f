@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 08:26:34 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:26:35 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -41,6 +41,20 @@
       <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-10.mp3" length="6632492" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-x-2026-12-10</guid>
       <itunes:duration>00:13:49</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>2026-12-10 RSS 新闻日报</title>
+      <itunes:title>2026-12-10 RSS 新闻日报</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>2026-12-10 RSS 新闻日报（单人口播）：交付加速，风险升温 今日判断：AI需求仍强，落地能力与合规成本决定价值。 1. OpenAI测试智能体外呼，助手进入真实通信。 2. 台积电11月销售增64%，算力需求持续兑现。 3. 英伟达调查潜在出口违规，芯片交付添变数。 接下来要盯什么：订单、任务成功率与出口政策。  内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
+      <itunes:summary>2026-12-10 RSS 新闻日报（单人口播）：交付加速，风险升温 今日判断：AI需求仍强，落地能力与合规成本决定价值。 1. OpenAI测试智能体外呼，助手进入真实通信。 2. 台积电11月销售增64%，算力需求持续兑现。 3. 英伟达调查潜在出口违规，芯片交付添变数。 接下来要盯什么：订单、任务成功率与出口政策。  内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-rss-2026-12-10.mp3" length="9088364" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-rss-2026-12-10</guid>
+      <itunes:duration>00:18:56</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
@@ -1683,20 +1697,6 @@
       <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-rss-2026-10-28.mp3" length="6334700" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-rss-2026-10-28</guid>
       <itunes:duration>00:13:12</itunes:duration>
-      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>2026-10-28 每日简报</title>
-      <itunes:title>2026-10-28 每日简报</itunes:title>
-      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
-      <description>Anthropic 递交 S-1 准备以 ANT 在纳斯达克上市：上半年收入 163 亿美元、账面亏损 807 亿，多空两派读出截然不同的故事。招股书反而带动半导体反弹，但 Meta 近千亿股权融资和马斯克「新云成片倒下」的说法凸显算力融资压力。今晚美联储议息叠加微软、谷歌财报；另有 iPhone Duo 屏幕问题、Kimi K3.1 Pro 额度争议、五中全会人事与反诈博主遇害案。</description>
-      <itunes:summary>Anthropic 递交 S-1 准备以 ANT 在纳斯达克上市：上半年收入 163 亿美元、账面亏损 807 亿，多空两派读出截然不同的故事。招股书反而带动半导体反弹，但 Meta 近千亿股权融资和马斯克「新云成片倒下」的说法凸显算力融资压力。今晚美联储议息叠加微软、谷歌财报；另有 iPhone Duo 屏幕问题、Kimi K3.1 Pro 额度争议、五中全会人事与反诈博主遇害案。</itunes:summary>
-      <pubDate>Wed, 28 Oct 2026 08:30:00 +0800</pubDate>
-      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-10-28.mp3" length="5020652" type="audio/mpeg"/>
-      <guid isPermaLink="false">jj-daily-brief-2026-10-28</guid>
-      <itunes:duration>00:10:28</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
