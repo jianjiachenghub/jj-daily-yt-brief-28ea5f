@@ -1,5 +1,15 @@
 [
  {
+  "slug": "x",
+  "date": "2026-12-11",
+  "title": "2026-12-11 X 精选",
+  "description": "Anthropic 的 Claude Duet 结束预览全面开放，阿里 Qwen-SVG 用代码统一图像、动画和声音，谷歌发布新一代语音转写模型。工程方面有 Uber 的 AI 软件工厂、Cursor 秋季开发者习惯报告，以及中文开发者的 Claude Code 上下文精简和 Agent Cast 多智能体调度。投资方面包括美国 11 月 CPI、标普 500 单日下跌 2.9%、Nscale 数据中心停工和博通财报。",
+  "file": "brief-x-2026-12-11.mp3",
+  "length": 4660652,
+  "duration": "00:09:43",
+  "pubDate": "Fri, 11 Dec 2026 09:00:00 +0800"
+ },
+ {
   "slug": "youtube",
   "date": "2026-12-11",
   "title": "2026-12-11 每日简报",
