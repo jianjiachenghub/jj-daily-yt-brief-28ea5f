@@ -1,6 +1,16 @@
 [
  {
   "slug": "x",
+  "date": "2026-12-12",
+  "title": "2026-12-12 X 精选",
+  "description": "OpenAI 发布 GPT-6.3 Astra，订阅用量提升到上一代的 3 倍，首次能直接理解音频和视频，并新增长达 24 小时的持续模式。Anthropic 因内部模型能力提升，上调了对 AI 自动改进 AI 和失对齐风险的评估。工程方面整理了 OpenAI 的智能体评测流程、LangChain 智能体工程调查和一篇上下文工程实测；投资方面包括美银关于注意力定价的 2027 展望、油价大跌和美联储小额购债。",
+  "file": "brief-x-2026-12-12.mp3",
+  "length": 4635884,
+  "duration": "00:09:39",
+  "pubDate": "Sat, 12 Dec 2026 09:00:00 +0800"
+ },
+ {
+  "slug": "x",
   "date": "2026-12-11",
   "title": "2026-12-11 X 精选",
   "description": "Anthropic 的 Claude Duet 结束预览全面开放，阿里 Qwen-SVG 用代码统一图像、动画和声音，谷歌发布新一代语音转写模型。工程方面有 Uber 的 AI 软件工厂、Cursor 秋季开发者习惯报告，以及中文开发者的 Claude Code 上下文精简和 Agent Cast 多智能体调度。投资方面包括美国 11 月 CPI、标普 500 单日下跌 2.9%、Nscale 数据中心停工和博通财报。",
