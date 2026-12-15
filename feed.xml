@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 09:19:23 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:50:08 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -27,6 +27,20 @@
       <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-15.mp3" length="5078444" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-x-2026-12-15</guid>
       <itunes:duration>00:10:35</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>2026-12-15 每日简报</title>
+      <itunes:title>2026-12-15 每日简报</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>甲骨文财报营收和云业务超预期，但在手订单环比减少、自由现金流继续大额流出，博主和分析师的分歧落在需求、供给还是融资。财女珍妮和布伦特·约翰逊把美联储的储备管理购债与量化宽松分开，认为它不是转向放水。最佳拍档同日解读马斯克「已经在奇点里」的乐观判断和比尔·盖茨「创新应当放缓」的警告；习近平抵达迈阿密出席 G20，讲话中称「保护主义保护不出新常态」。</description>
+      <itunes:summary>甲骨文财报营收和云业务超预期，但在手订单环比减少、自由现金流继续大额流出，博主和分析师的分歧落在需求、供给还是融资。财女珍妮和布伦特·约翰逊把美联储的储备管理购债与量化宽松分开，认为它不是转向放水。最佳拍档同日解读马斯克「已经在奇点里」的乐观判断和比尔·盖茨「创新应当放缓」的警告；习近平抵达迈阿密出席 G20，讲话中称「保护主义保护不出新常态」。</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-12-15.mp3" length="5674220" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-2026-12-15</guid>
+      <itunes:duration>00:11:49</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
