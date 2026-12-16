@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 10:14:03 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:33:07 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-17 每日简报</title>
+      <itunes:title>2026-12-17 每日简报</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>川习会谈后，新华社称双方同意在芯片领域合作，美方没有发声，英伟达却被曝暂停向中国供应合规芯片；卢特尼克出席参议院听证会，出口管制成为焦点。人工智能的争论转向利空从哪来：猴哥财经、美投侃新闻等拆解英伟达账期和融资风险，甲骨文的现金流与机构 2027 年展望也被讨论。點線面解释 G7 五大央行二十年来首次同年加息，订阅外还有 Jassy 谈亚马逊的 AI 投入、CNN 从债市看 AI 压力、汉克对美联储的货币主义判断。</description>
+      <itunes:summary>川习会谈后，新华社称双方同意在芯片领域合作，美方没有发声，英伟达却被曝暂停向中国供应合规芯片；卢特尼克出席参议院听证会，出口管制成为焦点。人工智能的争论转向利空从哪来：猴哥财经、美投侃新闻等拆解英伟达账期和融资风险，甲骨文的现金流与机构 2027 年展望也被讨论。點線面解释 G7 五大央行二十年来首次同年加息，订阅外还有 Jassy 谈亚马逊的 AI 投入、CNN 从债市看 AI 压力、汉克对美联储的货币主义判断。</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-12-17.mp3" length="5819756" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-2026-12-17</guid>
+      <itunes:duration>00:12:07</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-16 X 精选</title>
       <itunes:title>2026-12-16 X 精选</itunes:title>
