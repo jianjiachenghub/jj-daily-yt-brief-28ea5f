@@ -1,6 +1,16 @@
 [
  {
   "slug": "x",
+  "date": "2026-12-16",
+  "title": "2026-12-16 X 精选",
+  "description": "Sakana AI 开源编程智能体 Sakana Code 与多模型编排系统 Fugu Max v2，Anthropic 披露内部智能体工作时长一年增长约 500 倍，Google 发布决策模型 Gemini Decision 2。工程方面有 Baye 的 Xcode 编译缓存方案、Claude Code 的代码审查评测工具 eval builder，以及宝玉修复性能问题的流程。投资方面，纽约联储主席 Williams 释放鹰派信号，美股周二继续下跌、道指年内转跌，英伟达客户融资与暂停对华供应合规芯片的报道引发讨论。",
+  "file": "brief-x-2026-12-16.mp3",
+  "length": 5442092,
+  "duration": "00:11:20",
+  "pubDate": "Wed, 16 Dec 2026 09:00:00 +0800"
+ },
+ {
+  "slug": "x",
   "date": "2026-12-15",
   "title": "2026-12-15 X 精选",
   "description": "DeepSeek 发布 V4.1-Flash-1214，架构不变、靠后训练大幅提升智能体能力；OpenAI 推出可用语音实时指挥的电脑操作功能 Skydive；浙大博士生宣称解决 JEPA，论文代码尚未公开。工程方面有 Anthropic 用 Claude 做压力测试的上线经验、Grok Build 的开发流程改造指南、宝玉的智能体工具组合，以及 Antigravity 日志缺陷。投资与商业方面包括甲骨文财报、美股周一芯片股领跌、摩根大通对 AI 原生化互联网公司的展望，以及 ChatGPT 合并 Chat 与 Work、谷歌新版 Gemini 智能体和路透社披露的 AI 辅助攻击。",
