@@ -1,5 +1,15 @@
 [
  {
+  "slug": "x",
+  "date": "2026-12-17",
+  "title": "2026-12-17 X 精选",
+  "description": "Google 发布网络安全模型 Gemini Titanium 和两款实时语音模型 Gemini Live 1、Gemini Live Duplex 1；字节跳动披露 Seedance 视频生成只占其 1.4% 的推理用量。工程方面有高策对 Codex 桌面端 Skydive 的逆向拆解、nanobot 维护者的上下文压缩长文、Slack 内部编程智能体 Speck 和 Shopify 的 PR 与事故数据。投资方面，美股周三由芯片股带动反弹，苹果与美光宣布约 85 亿美元存储合作，美国 12 月 PMI 不及预期。商业方面，Replit 收购开源编程智能体 Cline，美国四个州起诉多家 AI 公司。",
+  "file": "brief-x-2026-12-17.mp3",
+  "length": 6198572,
+  "duration": "00:12:55",
+  "pubDate": "Thu, 17 Dec 2026 09:00:00 +0800"
+ },
+ {
   "slug": "youtube",
   "date": "2026-12-17",
   "title": "2026-12-17 每日简报",

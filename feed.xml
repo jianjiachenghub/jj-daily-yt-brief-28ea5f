@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 06:33:07 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:27:36 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-17 X 精选</title>
+      <itunes:title>2026-12-17 X 精选</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>Google 发布网络安全模型 Gemini Titanium 和两款实时语音模型 Gemini Live 1、Gemini Live Duplex 1；字节跳动披露 Seedance 视频生成只占其 1.4% 的推理用量。工程方面有高策对 Codex 桌面端 Skydive 的逆向拆解、nanobot 维护者的上下文压缩长文、Slack 内部编程智能体 Speck 和 Shopify 的 PR 与事故数据。投资方面，美股周三由芯片股带动反弹，苹果与美光宣布约 85 亿美元存储合作，美国 12 月 PMI 不及预期。商业方面，Replit 收购开源编程智能体 Cline，美国四个州起诉多家 AI 公司。</description>
+      <itunes:summary>Google 发布网络安全模型 Gemini Titanium 和两款实时语音模型 Gemini Live 1、Gemini Live Duplex 1；字节跳动披露 Seedance 视频生成只占其 1.4% 的推理用量。工程方面有高策对 Codex 桌面端 Skydive 的逆向拆解、nanobot 维护者的上下文压缩长文、Slack 内部编程智能体 Speck 和 Shopify 的 PR 与事故数据。投资方面，美股周三由芯片股带动反弹，苹果与美光宣布约 85 亿美元存储合作，美国 12 月 PMI 不及预期。商业方面，Replit 收购开源编程智能体 Cline，美国四个州起诉多家 AI 公司。</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-17.mp3" length="6198572" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-x-2026-12-17</guid>
+      <itunes:duration>00:12:55</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-17 每日简报</title>
       <itunes:title>2026-12-17 每日简报</itunes:title>
