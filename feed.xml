@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 08:27:36 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:29:06 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-18 X 精选</title>
+      <itunes:title>2026-12-18 X 精选</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>2026-12-18 X 精选：Anthropic 发布 Claude 提出的数百个生物学猜想并出资邀请科学家验证，Mistral 发布开放权重模型 Mistral 5 Flash 和 Nano，Google 发布生物医学嵌入模型 EmbeddingGemma for Biomedicine。工程方面，Claude Code 团队重新梳理长会话最佳实践，Uber 用自家合并请求评测 19 款模型，Atlassian 数据显示 AI 代码越多等待人工评审越久。投资方面，美股周四大幅反弹，美光财报超预期但盘后下跌；商业方面，欧盟对 TikTok 处以 19.1 亿欧元罚款。</description>
+      <itunes:summary>2026-12-18 X 精选：Anthropic 发布 Claude 提出的数百个生物学猜想并出资邀请科学家验证，Mistral 发布开放权重模型 Mistral 5 Flash 和 Nano，Google 发布生物医学嵌入模型 EmbeddingGemma for Biomedicine。工程方面，Claude Code 团队重新梳理长会话最佳实践，Uber 用自家合并请求评测 19 款模型，Atlassian 数据显示 AI 代码越多等待人工评审越久。投资方面，美股周四大幅反弹，美光财报超预期但盘后下跌；商业方面，欧盟对 TikTok 处以 19.1 亿欧元罚款。</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-18.mp3" length="6288044" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-x-2026-12-18</guid>
+      <itunes:duration>00:13:06</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-17 X 精选</title>
       <itunes:title>2026-12-17 X 精选</itunes:title>

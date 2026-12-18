@@ -1,6 +1,16 @@
 [
  {
   "slug": "x",
+  "date": "2026-12-18",
+  "title": "2026-12-18 X 精选",
+  "description": "2026-12-18 X 精选：Anthropic 发布 Claude 提出的数百个生物学猜想并出资邀请科学家验证，Mistral 发布开放权重模型 Mistral 5 Flash 和 Nano，Google 发布生物医学嵌入模型 EmbeddingGemma for Biomedicine。工程方面，Claude Code 团队重新梳理长会话最佳实践，Uber 用自家合并请求评测 19 款模型，Atlassian 数据显示 AI 代码越多等待人工评审越久。投资方面，美股周四大幅反弹，美光财报超预期但盘后下跌；商业方面，欧盟对 TikTok 处以 19.1 亿欧元罚款。",
+  "file": "brief-x-2026-12-18.mp3",
+  "length": 6288044,
+  "duration": "00:13:06",
+  "pubDate": "Fri, 18 Dec 2026 09:00:00 +0800"
+ },
+ {
+  "slug": "x",
   "date": "2026-12-17",
   "title": "2026-12-17 X 精选",
   "description": "Google 发布网络安全模型 Gemini Titanium 和两款实时语音模型 Gemini Live 1、Gemini Live Duplex 1；字节跳动披露 Seedance 视频生成只占其 1.4% 的推理用量。工程方面有高策对 Codex 桌面端 Skydive 的逆向拆解、nanobot 维护者的上下文压缩长文、Slack 内部编程智能体 Speck 和 Shopify 的 PR 与事故数据。投资方面，美股周三由芯片股带动反弹，苹果与美光宣布约 85 亿美元存储合作，美国 12 月 PMI 不及预期。商业方面，Replit 收购开源编程智能体 Cline，美国四个州起诉多家 AI 公司。",
