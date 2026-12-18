@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 08:29:06 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:34:16 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -27,6 +27,20 @@
       <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-18.mp3" length="6288044" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-x-2026-12-18</guid>
       <itunes:duration>00:13:06</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>2026-12-18 每日简报</title>
+      <itunes:title>2026-12-18 每日简报</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>12月18日：Anthropic 新模型传闻与芯片贷款洽谈、苹果—美光长约带动半导体反弹；Burry 对冲式转入英伟达长期看涨；卢特尼克听证与美光财报校验需求；文昭谈2027化债时间表；王志安补G20场面。</description>
+      <itunes:summary>12月18日：Anthropic 新模型传闻与芯片贷款洽谈、苹果—美光长约带动半导体反弹；Burry 对冲式转入英伟达长期看涨；卢特尼克听证与美光财报校验需求；文昭谈2027化债时间表；王志安补G20场面。</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-12-18.mp3" length="4084652" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-2026-12-18</guid>
+      <itunes:duration>00:08:31</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
