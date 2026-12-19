@@ -1,6 +1,16 @@
 [
  {
   "slug": "x",
+  "date": "2026-12-19",
+  "title": "2026-12-19 X 精选",
+  "description": "2026-12-19 X 精选：Google 发布 Gemini Helium，第三方评测显示其智能指数与 Claude Opus 5.5 持平、成本约为三分之一；OpenAI 更新实时语音模型 GPT-Live-1.2，Meta 发布 300 亿参数开放权重模型 Muse Glimmer 1.5。工程方面，Anthropic 发布研究预览版编程语言 Rattle，Addy Osmani 长文讨论编程智能体的测试与验证。投资方面，美股周五连续第三天上涨，Anthropic 市值首次超过 2 万亿美元。",
+  "file": "brief-x-2026-12-19.mp3",
+  "length": 4517996,
+  "duration": "00:09:25",
+  "pubDate": "Sat, 19 Dec 2026 09:00:00 +0800"
+ },
+ {
+  "slug": "x",
   "date": "2026-12-18",
   "title": "2026-12-18 X 精选",
   "description": "2026-12-18 X 精选：Anthropic 发布 Claude 提出的数百个生物学猜想并出资邀请科学家验证，Mistral 发布开放权重模型 Mistral 5 Flash 和 Nano，Google 发布生物医学嵌入模型 EmbeddingGemma for Biomedicine。工程方面，Claude Code 团队重新梳理长会话最佳实践，Uber 用自家合并请求评测 19 款模型，Atlassian 数据显示 AI 代码越多等待人工评审越久。投资方面，美股周四大幅反弹，美光财报超预期但盘后下跌；商业方面，欧盟对 TikTok 处以 19.1 亿欧元罚款。",
