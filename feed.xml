@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 06:19:07 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:28:46 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-22 X 精选</title>
+      <itunes:title>2026-12-22 X 精选</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>OpenAI 推出 Voyager 计划、GPT-Ada 与 GPT-6.2 Cyber，Anthropic 同日发布登顶评测的 Claude Opus 5.6 与 Sonnet 5.6 却因研究限制风波在纳入纳指 100 首日大跌 11%；工程圈迎来斯坦福 CS329Z Agent 工程课开源、OpenAI Markdown+JSX 动态 UI 架构与 Shopify 可塑软件 Shell；投资与科技方面，Citadel 首次转多 AI、欧盟审查英伟达 129 亿美元收购 Hugging Face、黄仁勋发全员信致歉并力挺开放 AI，SpaceX 星舰成功入轨开启 21 小时绕地测试。</description>
+      <itunes:summary>OpenAI 推出 Voyager 计划、GPT-Ada 与 GPT-6.2 Cyber，Anthropic 同日发布登顶评测的 Claude Opus 5.6 与 Sonnet 5.6 却因研究限制风波在纳入纳指 100 首日大跌 11%；工程圈迎来斯坦福 CS329Z Agent 工程课开源、OpenAI Markdown+JSX 动态 UI 架构与 Shopify 可塑软件 Shell；投资与科技方面，Citadel 首次转多 AI、欧盟审查英伟达 129 亿美元收购 Hugging Face、黄仁勋发全员信致歉并力挺开放 AI，SpaceX 星舰成功入轨开启 21 小时绕地测试。</itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-22.mp3" length="4461356" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-x-2026-12-22</guid>
+      <itunes:duration>00:09:18</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-22 每日简报</title>
       <itunes:title>2026-12-22 每日简报</itunes:title>
