@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 08:30:25 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:26:29 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-24 每日简报</title>
+      <itunes:title>2026-12-24 每日简报</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>标普将英伟达信用评级下调至 AA- 且美国 11 月核心 PCE 高于预期，多家频道拆解英伟达「AI 界央行」融资敞口、美国最严芯片法案的三次权力转移与「芯片美元」隐患；AI 侧聚焦 OpenAI GPT-Ada 与 Claude Opus 5.6 深夜对轰、DeClaude 开源反水及 Palantir CEO 对闭源模型商业逻辑的炮轰；同时涵盖潘石屹张欣离岸信托补税、胖东来 68 页调查报告争议、上海网约车新规运力断崖与星舰通往登月的剩余四道关卡。</description>
+      <itunes:summary>标普将英伟达信用评级下调至 AA- 且美国 11 月核心 PCE 高于预期，多家频道拆解英伟达「AI 界央行」融资敞口、美国最严芯片法案的三次权力转移与「芯片美元」隐患；AI 侧聚焦 OpenAI GPT-Ada 与 Claude Opus 5.6 深夜对轰、DeClaude 开源反水及 Palantir CEO 对闭源模型商业逻辑的炮轰；同时涵盖潘石屹张欣离岸信托补税、胖东来 68 页调查报告争议、上海网约车新规运力断崖与星舰通往登月的剩余四道关卡。</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-12-24.mp3" length="5197676" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-2026-12-24</guid>
+      <itunes:duration>00:10:50</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-23 X 精选</title>
       <itunes:title>2026-12-23 X 精选</itunes:title>
