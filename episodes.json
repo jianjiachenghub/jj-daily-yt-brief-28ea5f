@@ -1,5 +1,15 @@
 [
  {
+  "slug": "x",
+  "date": "2026-12-23",
+  "title": "2026-12-23 X 精选",
+  "description": "本期涵盖 OpenAI 推出 Voyager 计划与 GPT-Ada 反向加速研发、SpaceX 星舰第 16 飞实现人类首次入轨火箭两级完整回收、Figure AI 400 台人形机器人 5 分钟实景强化学习闭环，以及 Vercel skills.sh 技能市场遭恶意木马刷榜预警与谷歌开源代码知识图谱 SpannerCG。同时拆解美国国会全票通过《2026 年出口管制现代化法案》对半导体板块的影响、英伟达 GPU 全生命周期所有权新商业模式，以及 Mike Krieger、Aaron Levie 等人对 AI 时代软件护城河的最新判断。",
+  "file": "brief-x-2026-12-23.mp3",
+  "length": 5229164,
+  "duration": "00:10:54",
+  "pubDate": "Wed, 23 Dec 2026 09:00:00 +0800"
+ },
+ {
   "slug": "youtube",
   "date": "2026-12-23",
   "title": "2026-12-23 每日简报",

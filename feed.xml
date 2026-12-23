@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 06:23:10 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:30:25 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-23 X 精选</title>
+      <itunes:title>2026-12-23 X 精选</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>本期涵盖 OpenAI 推出 Voyager 计划与 GPT-Ada 反向加速研发、SpaceX 星舰第 16 飞实现人类首次入轨火箭两级完整回收、Figure AI 400 台人形机器人 5 分钟实景强化学习闭环，以及 Vercel skills.sh 技能市场遭恶意木马刷榜预警与谷歌开源代码知识图谱 SpannerCG。同时拆解美国国会全票通过《2026 年出口管制现代化法案》对半导体板块的影响、英伟达 GPU 全生命周期所有权新商业模式，以及 Mike Krieger、Aaron Levie 等人对 AI 时代软件护城河的最新判断。</description>
+      <itunes:summary>本期涵盖 OpenAI 推出 Voyager 计划与 GPT-Ada 反向加速研发、SpaceX 星舰第 16 飞实现人类首次入轨火箭两级完整回收、Figure AI 400 台人形机器人 5 分钟实景强化学习闭环，以及 Vercel skills.sh 技能市场遭恶意木马刷榜预警与谷歌开源代码知识图谱 SpannerCG。同时拆解美国国会全票通过《2026 年出口管制现代化法案》对半导体板块的影响、英伟达 GPU 全生命周期所有权新商业模式，以及 Mike Krieger、Aaron Levie 等人对 AI 时代软件护城河的最新判断。</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-23.mp3" length="5229164" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-x-2026-12-23</guid>
+      <itunes:duration>00:10:54</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-23 每日简报</title>
       <itunes:title>2026-12-23 每日简报</itunes:title>
