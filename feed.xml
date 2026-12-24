@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 08:27:18 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:33:45 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-25 每日简报</title>
+      <itunes:title>2026-12-25 每日简报</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>美中贸易休战再延半年与 SpaceX 拟向英伟达采购约 2500 亿美元芯片点燃年末圣诞行情，同时美国 AI 芯片出口管制法案引发白宫国会博弈与欧盟遗憾；技术侧 DeepSeek 开源存储系统 3FS 论文与 Anthropic 270 条 AI 生物学猜想成为焦点，国内讨论则围绕张欣补税公告的追征期法律机制、中国社保可持续性与《沙丘 3》取消点映展开。</description>
+      <itunes:summary>美中贸易休战再延半年与 SpaceX 拟向英伟达采购约 2500 亿美元芯片点燃年末圣诞行情，同时美国 AI 芯片出口管制法案引发白宫国会博弈与欧盟遗憾；技术侧 DeepSeek 开源存储系统 3FS 论文与 Anthropic 270 条 AI 生物学猜想成为焦点，国内讨论则围绕张欣补税公告的追征期法律机制、中国社保可持续性与《沙丘 3》取消点映展开。</itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-12-25.mp3" length="4749932" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-2026-12-25</guid>
+      <itunes:duration>00:09:54</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-24 X 精选</title>
       <itunes:title>2026-12-24 X 精选</itunes:title>
