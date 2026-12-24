@@ -1,5 +1,15 @@
 [
  {
+  "slug": "x",
+  "date": "2026-12-24",
+  "title": "2026-12-24 X 精选",
+  "description": "本期 X 精选覆盖 AI、软件工程、科技、商业与投资五大领域：重点解读 Sam Altman 呼吁设立美国联邦 AI 监管机构、METR 对 Anthropic 内部五万个 AI 团队的深度安全审计，以及 Kimi K3.2 Flash 登顶开源编程榜；工程侧聚焦 Claude Code 创始人最新 12 条云端工作流与 Grok Build 两人月合 6806 个 PR 的多 Agent 分治架构；商业与市场则关注 Stripe Agent 自主稳定币支付、Anthropic 生物学专利争议、中美芯片与稀土博弈、GPT-Ada 引发的算力硬件通缩讨论及美国通胀与加息预期。",
+  "file": "brief-x-2026-12-24.mp3",
+  "length": 5074028,
+  "duration": "00:10:34",
+  "pubDate": "Thu, 24 Dec 2026 09:00:00 +0800"
+ },
+ {
   "slug": "youtube",
   "date": "2026-12-24",
   "title": "2026-12-24 每日简报",
