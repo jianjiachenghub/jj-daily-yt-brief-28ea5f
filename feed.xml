@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 08:28:15 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:30:30 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -24,9 +24,9 @@
       <description>本期 X 精选涵盖马斯克披露 Grok 4.8 1.8T/3.6T 循环架构进展、MiniMax Bunny 常驻 AI 管家编排实践与英伟达开源电脑操控框架 NOCA；软件工程与科技板块聚焦 yetone 开源跨端客户端 Alma、94KB 网页提取库 Webxtract、谷歌 Chrome 前端技能包及 ADI 为 LTspice 内置官方 MCP；商业与投资部分梳理外媒披露字节 Seed 吴永辉离职动态、AI 时代软件护城河重估、特朗普拟拖延否决芯片出口管制法案博弈，以及 VIX 暴跌 59% 与德银对 2027 年 AI 资本开支降温风险的警示。</description>
       <itunes:summary>本期 X 精选涵盖马斯克披露 Grok 4.8 1.8T/3.6T 循环架构进展、MiniMax Bunny 常驻 AI 管家编排实践与英伟达开源电脑操控框架 NOCA；软件工程与科技板块聚焦 yetone 开源跨端客户端 Alma、94KB 网页提取库 Webxtract、谷歌 Chrome 前端技能包及 ADI 为 LTspice 内置官方 MCP；商业与投资部分梳理外媒披露字节 Seed 吴永辉离职动态、AI 时代软件护城河重估、特朗普拟拖延否决芯片出口管制法案博弈，以及 VIX 暴跌 59% 与德银对 2027 年 AI 资本开支降温风险的警示。</itunes:summary>
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0800</pubDate>
-      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-25.mp3" length="7595180" type="audio/mpeg"/>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-25.mp3" length="5727212" type="audio/mpeg"/>
       <guid isPermaLink="false">jj-daily-brief-x-2026-12-25</guid>
-      <itunes:duration>00:15:49</itunes:duration>
+      <itunes:duration>00:11:56</itunes:duration>
       <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
