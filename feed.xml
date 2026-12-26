@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 08:07:17 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:31:16 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-26 X 精选</title>
+      <itunes:title>2026-12-26 X 精选</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>本期 X 精选包括谷歌 Gemini 4 医学能力评估、英伟达开源的 code-to-video 智能体框架，以及 OpenAI 多智能体研究报告的中文转述。软件工程部分讨论 Theo 发布的智能体操作系统 t3os、单元测试取舍、Skill 清理和并行智能体的收敛。投资部分记录特朗普表示将签署芯片出口管制法案，以及 Coinbase 平台漏洞事件中官方声明与链上金额口径的差异。</description>
+      <itunes:summary>本期 X 精选包括谷歌 Gemini 4 医学能力评估、英伟达开源的 code-to-video 智能体框架，以及 OpenAI 多智能体研究报告的中文转述。软件工程部分讨论 Theo 发布的智能体操作系统 t3os、单元测试取舍、Skill 清理和并行智能体的收敛。投资部分记录特朗普表示将签署芯片出口管制法案，以及 Coinbase 平台漏洞事件中官方声明与链上金额口径的差异。</itunes:summary>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-26.mp3" length="7205420" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-x-2026-12-26</guid>
+      <itunes:duration>00:15:01</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-26 YouTube 每日简报</title>
       <itunes:title>2026-12-26 YouTube 每日简报</itunes:title>
