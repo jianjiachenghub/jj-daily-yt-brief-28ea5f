@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 06:39:41 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:23:23 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-28 X 精选</title>
+      <itunes:title>2026-12-28 X 精选</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>本期整理过去一天 X 上的技术和投资讨论。OpenAI 宣称给出完整的 Birch–Swinnerton-Dyer 猜想证明，但外界尚未独立核验。工程侧集中在把检查前移、复盘历史缺陷，以及智能体改界面时人如何看见架构。投资侧需要分清：特朗普说不签署芯片出口管制法案，并不等于否决。</description>
+      <itunes:summary>本期整理过去一天 X 上的技术和投资讨论。OpenAI 宣称给出完整的 Birch–Swinnerton-Dyer 猜想证明，但外界尚未独立核验。工程侧集中在把检查前移、复盘历史缺陷，以及智能体改界面时人如何看见架构。投资侧需要分清：特朗普说不签署芯片出口管制法案，并不等于否决。</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-x-2026-12-28.mp3" length="4540460" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-x-2026-12-28</guid>
+      <itunes:duration>00:09:28</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-28 每日简报</title>
       <itunes:title>2026-12-28 每日简报</itunes:title>
