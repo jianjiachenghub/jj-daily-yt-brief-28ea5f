@@ -7,7 +7,7 @@
     <description>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</description>
     <language>zh-cn</language>
     <copyright>Jiacheng, AI 整理内容仅供个人收听</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 08:35:22 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:19:55 +0800</lastBuildDate>
     <itunes:author>Jiacheng</itunes:author>
     <itunes:owner><itunes:name>Jiacheng</itunes:name></itunes:owner>
     <itunes:summary>每个工作日早上，把我订阅的财经、美股、政经类 YouTube 频道当天更新，以及 X 上当天的高质量帖子精选，各做成一段口语化的语音简报，通勤路上听。内容为 AI 整理，仅供信息参考，不构成投资建议。</itunes:summary>
@@ -17,6 +17,20 @@
     <image><url>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg</url><title>Jiacheng 每日财经与政经简报</title><link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link></image>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <itunes:category text="News"/>
+    <item>
+      <title>2026-12-30 每日简报</title>
+      <itunes:title>2026-12-30 每日简报</itunes:title>
+      <link>https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/</link>
+      <description>美国对华芯片禁令升级至存量设备维修，SemiAnalysis 质疑英伟达推理护城河且华尔街转向博通，中科院海光推出金刚石散热 AI 芯片；Anthropic 揭秘 4.3 万 AI Agent 内部协作与内耗，李笛复盘微软小冰算力治理败局；美古断交后多视角拆解白宫“以打促谈”剧本与古巴外汇生死线，附 2027 美股选股与加密联动观察。</description>
+      <itunes:summary>美国对华芯片禁令升级至存量设备维修，SemiAnalysis 质疑英伟达推理护城河且华尔街转向博通，中科院海光推出金刚石散热 AI 芯片；Anthropic 揭秘 4.3 万 AI Agent 内部协作与内耗，李笛复盘微软小冰算力治理败局；美古断交后多视角拆解白宫“以打促谈”剧本与古巴外汇生死线，附 2027 美股选股与加密联动观察。</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 08:30:00 +0800</pubDate>
+      <enclosure url="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/episodes/brief-2026-12-30.mp3" length="5530796" type="audio/mpeg"/>
+      <guid isPermaLink="false">jj-daily-brief-2026-12-30</guid>
+      <itunes:duration>00:11:31</itunes:duration>
+      <itunes:image href="https://jianjiachenghub.github.io/jj-daily-yt-brief-28ea5f/cover.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-29 X 精选</title>
       <itunes:title>2026-12-29 X 精选</itunes:title>
