@@ -1,5 +1,15 @@
 [
  {
+  "slug": "x",
+  "date": "2026-12-30",
+  "title": "2026-12-30 X 精选",
+  "description": "本期 X 精选聚焦 AI「代码参数量」与端侧极简部署双向突围：OpenAI 翁家翌以 365 字节到 5KB 进化代码打通机器人转笔与 JEPA 五大任务，Telegram 开源语音模型 TinyASR 登顶 Hugging Face，yetone 发布 100% 纯自举系统语言 Ichor。同时梳理 Alphabet 首次因 Gemini 4 代码被盗触发 SEC Item 1.05 披露、SpaceX 申请 605 颗月球卫星网络 Lunarlink、美债拍卖遇冷引发金银回调与银行业浮亏回升，以及 T3 Code 遭遇苹果 App Store 下架危机与中国培育钻石产能转向 AI 芯片散热的产业机遇。",
+  "file": "brief-x-2026-12-30.mp3",
+  "length": 4943852,
+  "duration": "00:10:18",
+  "pubDate": "Wed, 30 Dec 2026 09:00:00 +0800"
+ },
+ {
   "slug": "youtube",
   "date": "2026-12-30",
   "title": "2026-12-30 每日简报",
